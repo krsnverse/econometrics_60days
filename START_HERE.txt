@@ -1,0 +1,23 @@
+MA ECONOMETRICS  |  WINDOWS QUICK START
+Today you can preview Simple_regression.ipynb. Day 1 begins on 23 December 2026 in Roadmap.pdf. Keep your own book PDF handy. Progress.csv opens in Excel or LibreOffice. Use a copy to mark your progress.
+
+1. Right-click the ZIP and choose Extract All. Open the extracted Course folder containing the notebooks and data folder. Keep them together.
+2. Install Python 3.12 for Windows from https://www.python.org/downloads/windows/ if needed. Include the Python launcher. In File Explorer click the folder address bar, type cmd and press Enter. In the command window run each line separately. Internet is needed for installation.
+
+py -3.12 -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\python.exe -m jupyterlab
+
+If you have another compatible Python 3 installed, try py -3 instead of py -3.12. If py is missing but python --version works, use python -m venv .venv instead. The virtual environment keeps the course packages in this folder.
+
+3. A local browser window opens. If necessary copy the local link from your own terminal into your browser. Keep that terminal open. Choose Python 3, open a notebook and use Shift+Enter to run one cell at a time. The number in brackets marks execution order. A star means the cell is busy. Ctrl+S saves work. The first regression calculation should print intercept 20.5 and slope -0.35.
+4. Later sessions only need the final launch command from the same folder. No paid account, API key or remote data download is required after installation. Use Kernel > Restart Kernel and Run All Cells to check the completed notebooks. For Lab exercises work one cell at a time. None is a blank to replace in practice cells.
+5. Missing module? Choose the kernel from the environment you installed and rerun the install line. File not found? Run import os then print(os.getcwd()) in a cell. Open the notebook beside the extracted data folder. NameError? Run the earlier setup cells first.
+
+READING ORDER
+Roadmap.pdf gives the daily assignments and printed page audit. L1 to L30 refer to the six local Applied Econ Lab notebooks, each containing five Lab days. Work through earlier examples in the same unit if variables have not been defined. Use Methods.ipynb as a reference for extra Python techniques. Simple_regression.ipynb includes the full derivation and a practice question without an answer. In India_CPI.ipynb run one section per project day. It writes growth.png, forecast.png and forecast_audit.csv. A fresh run overwrites those generated outputs, so rename any experiments you want to keep.
+
+DATA
+Original printed summaries: data/maputo.csv, Table 2.5, printed p. 69. Sample ID, count, mean and sample standard deviation of labour demand, measured in workers per day.
+Simulated: data/canteen.csv (day, rupees per meal, meals sold that day) and all five Lab files in Datasets_README.md. Every invented numeric scenario is simulated.
+Sourced substitute: data/india_cpi.csv, month in YYYY-MM and all-India combined general CPI, index points, 2012 = 100. RBI Table 162, https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23336 . Transcribed April–March across four financial years 2021–22 to 2024–25. Use a single series throughout. The data register in Roadmap.pdf details the book comparisons.
